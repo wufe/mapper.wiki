@@ -55,7 +55,7 @@ createMap<Source, Destination>(signature: sourceDestinationSignature, Destinatio
 
 It **returns a map object** which can be configured to set properties that will be mapped.  
 
-Read more in the [Map configuration](https://github.com/Wufe/mapper/wiki/Map-configuration) documentation page.
+Read more in the [Map configuration](https://github.com/Wufe/mapper/wiki/Map-configuration) and [Option configuration](https://github.com/Wufe/mapper/wiki/Option-configuration) documentation pages.
 
 ***
 
