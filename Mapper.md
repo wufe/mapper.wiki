@@ -9,7 +9,7 @@ The methods of the class are:
     for the *mapperConfiguration* refer to the [Mapper configuration](https://github.com/Wufe/mapper/wiki/Mapper-configuration) page.
 + `createMap<Source, Destination>(signature: MapSignature, destination: { new(): Destination})`
 + `map<Source, Destination>(signature: MapSignature, source: Source, destination?: Destination, mapActionConfiguration?: TMapConfigurationSetter)`  
-    for the *mapActionConfiguration* refer to [Map Configuration]https://github.com/Wufe/mapper/wiki/Map-configuration() page
+    for the *mapActionConfiguration* refer to [Map action configuration]https://github.com/Wufe/mapper/wiki/Map-action-configuration() page
 + `mapMany<Source, Destination>(signature: MapSignature, source: Source[], destination?: Destination[], mapActionConfiguration?: TMapConfigurationSetter)`  
 
 ### Signature
@@ -56,3 +56,30 @@ createMap<Source, Destination>(signature: sourceDestinationSignature, Destinatio
 It **returns a map object** which can be configured to set properties that will be mapped.  
 
 Read more in the [Map configuration](https://github.com/Wufe/mapper/wiki/Map-configuration) documentation page.
+
+***
+
+## Map
+
+The `map` method performs the mapping.
+
+Its syntax is  
+`map<Source, Destination>(signature: MapSignature, source: S, destination?: D, mapActionConfiguration?: TMapActionConfigurationSetter)`  
+
+The [signature](#signature) and the source object are required.  
+If not set, the destination will be generated with a `new` call.  
+Additional configuration for **this action only** can be set with the mapActionConfiguration function.  
+
+More info about the configuration in the [Map action configuration](https://github.com/Wufe/mapper/wiki/Map-action-configuration) documentation page.
+
+***
+
+## Map many
+
+The `mapMany` method is the same as map, it just returns an array of destination instead a single one, if [automatically map arrays](https://github.com/Wufe/mapper/wiki/Mapper-configuration#automatically-map-arrays) is set to `true` (default).
+
+***
+
+## Map array
+
+The `mapArray` method has the same syntax of `map`, but is used to map array of objects, even it [automatically map arrays](https://github.com/Wufe/mapper/wiki/Mapper-configuration#automatically-map-arrays) is set to false.  
