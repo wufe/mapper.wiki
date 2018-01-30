@@ -1,5 +1,5 @@
 # Mapper
-### [Mapper - Getting started](https://github.com/Wufe/mapper/wiki/Mapper---Home)  
+### [Mapper - Getting started](https://github.com/Wufe/mapper/wiki)  
 ### [Mapper](https://github.com/Wufe/mapper/wiki/Mapper)  
 ### [Map](https://github.com/Wufe/mapper/wiki/Map)  
 ### [Mapper configuration](https://github.com/Wufe/mapper/wiki/Mapper-configuration)  
