@@ -121,7 +121,7 @@ The `getParent` method returns the parent operation configuration object, set if
 So the result of the method **can be undefined**.  
 The parent object contains its depth, source entity, destination entity and signature.  
 
-A usage example has been shown [here](#Map-as)
+A usage example has been shown [here](#map-as)
 
 ***
 

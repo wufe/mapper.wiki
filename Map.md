@@ -19,7 +19,7 @@ The available methods are:
 + `forMember(selector: keyof Destination, operation: TOperationConfigurationSetter<S, D>)`  
 refer to [Operation configuration](https://github.com/Wufe/mapper/wiki/Operation-configuration)
 + `forSourceMember(selector: keyof Source, operation: TSourceOperationConfigurationSetter)`  
-refer to [Operation configuration - Source operation](https://github.com/Wufe/mapper/wiki/Operation-configuration#Source-configuration)
+refer to [Operation configuration - Source operation](https://github.com/Wufe/mapper/wiki/Operation-configuration#source-configuration)
 + `map(source: S | Array<S>, destination?: D | Array<D>) => D | Array<D>`
 
 ***
@@ -35,7 +35,7 @@ mapper.createMap<Source, Destination>(signature, Destination)
 ```
 
 This method lets you define a configuration that will be valid for the entire map.  
-The allowed configuration methods are the same in the [mapper configuration](https://github.com/Wufe/mapper/wiki/Mapper-configuration) plus the [preconditions](https://github.com/Wufe/mapper/wiki/Map-action-configuration#Preconditions) ones.  
+The allowed configuration methods are the same in the [mapper configuration](https://github.com/Wufe/mapper/wiki/Mapper-configuration) plus the [preconditions](https://github.com/Wufe/mapper/wiki/Map-action-configuration#preconditions) ones.  
 
 ***
 
@@ -61,7 +61,7 @@ Further information about the operation configuration can be found on the [Opera
 
 Set the operations referred by a source property.  
 
-Further information about the source operation configuration can be found on the [Operation configuration](https://github.com/Wufe/mapper/wiki/Operation-configuration#Soruce-configuration) documentation page.  
+Further information about the source operation configuration can be found on the [Operation configuration](https://github.com/Wufe/mapper/wiki/Operation-configuration#source-configuration) documentation page.  
 
 ***
 
