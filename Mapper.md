@@ -7,9 +7,9 @@ The methods of the class are:
 
 + `withConfiguration(mapperConfiguration: TMapperConfigurationSetter)`  
     for the *mapperConfiguration* refer to the [Mapper configuration](https://github.com/Wufe/mapper/wiki/Mapper-configuration) page.
-+ `createMap<Source, Destination>(signature: MapSignature, destination: { new(): Destination})`
++ `createMap<Source, Destination>(signature: MapSignature, destination: { new(): Destination})` refer to [Map](https://github.com/Wufe/mapper/wiki/Map) and [Map configuration](https://github.com/Wufe/mapper/wiki/Map-configuration)
 + `map<Source, Destination>(signature: MapSignature, source: Source, destination?: Destination, mapActionConfiguration?: TMapConfigurationSetter)`  
-    for the *mapActionConfiguration* refer to [Map action configuration]https://github.com/Wufe/mapper/wiki/Map-action-configuration() page
+    for the *mapActionConfiguration* refer to [Map action configuration](https://github.com/Wufe/mapper/wiki/Map-action-configuration) page
 + `mapMany<Source, Destination>(signature: MapSignature, source: Source[], destination?: Destination[], mapActionConfiguration?: TMapConfigurationSetter)`  
 
 ### Signature
@@ -55,7 +55,7 @@ createMap<Source, Destination>(signature: sourceDestinationSignature, Destinatio
 
 It **returns a map object** which can be configured to set properties that will be mapped.  
 
-Read more in the [Map configuration](https://github.com/Wufe/mapper/wiki/Map-configuration) and [Option configuration](https://github.com/Wufe/mapper/wiki/Option-configuration) documentation pages.
+Read more in the [Operation configuration](https://github.com/Wufe/mapper/wiki/Operation-configuration) documentation page.
 
 ***
 
