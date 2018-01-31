@@ -89,7 +89,7 @@ mapper
 
 mapper.createMap<ProductEntity, ProductModel>(productSign, ProductModel)
     .forMember('name', opt => opt.mapFrom(src => src.productName))
-    .forMember('prices', opt => opt.mapAs(src => src.prices), priceSign);
+    .forMember('prices', opt => opt.mapAs(src => src.prices, priceSign));
 
 mapper.createMap<PriceEntity, PriceModel>(priceSign, PriceModel)
     .forMember('amount', opt => opt.mapFrom(src => src.price))
@@ -103,7 +103,8 @@ mapper.createMap<PriceEntity, PriceModel>(priceSign, PriceModel)
             // Precondition not required but recommended
             const parent = opt.getParent<ProductEntity, ProductModel>();
             return parent && (parent.signature === productSign);
-        });
+        })
+    );
 ```
 
 This configuration will map ProductEntity into a ProductModel, and the source's PriceEntity's into PriceModel's.  
