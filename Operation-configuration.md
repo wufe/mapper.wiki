@@ -102,7 +102,7 @@ mapper.createMap<PriceEntity, PriceModel>(priceSign, PriceModel)
         .withPrecondition(() => {
             // Precondition not required but recommended
             const parent = opt.getParent<ProductEntity, ProductModel>();
-            return parent && (parent.signature === productSign);
+            return parent && (parent.source instanceof ProductEntity);
         })
     );
 ```
